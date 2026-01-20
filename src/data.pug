@@ -1,0 +1,102 @@
+extends layout.pug
+
+
+block content
+
+  fieldset.data__fieldset
+    legend.data__legend График
+    h3.data__subtitle Значение по оси OX
+    ul.data__list(type="none")
+      li
+        input(type="radio", name="X", value="type")
+        | Жанр
+      li
+        input(type="radio", name="X", value="country")
+        | Статус
+      li
+        input(type="radio", name="X", value="date")
+        | Рейтинг
+    h3.data__subtitle Значение по оси OY
+    ul.data__list(type="none")
+      li
+        input(type="checkbox", name="height")
+        | Страна
+      li
+        input(type="checkbox", name="height")
+        | Сезонов
+      li
+        input(type="checkbox", name="height")
+        | Серий
+    input(type="submit", value="Построить")
+  fieldset.data__fieldset
+    legend.data__legend Сортировка для поиска
+    label
+      | Первый уровень:
+      select#filter
+        option(value="all") Жанр
+        option(value="fantasy") Страна
+        option(value="figthting") Статус
+        option(value="thriller") Рейтинг
+        option(value="comedy") Название
+      | по убыванию?
+      input(type="checkbox")
+    br
+    label
+      | Второй уровень:
+      select#Country
+        option(value="all") Жанр
+        option(value="fantasy") Страна
+        option(value="figthting") Статус
+        option(value="thriller") Рейтинг
+        option(value="comedy") Название
+      | по убыванию?
+      input(type="checkbox")
+    br
+    label
+      | Третий уровень:
+      select#Rate
+        option(value="all") Жанр
+        option(value="fantasy") Страна
+        option(value="figthting") Статус
+        option(value="thriller") Рейтинг
+        option(value="comedy") Название
+      | по убыванию?
+      input(type="checkbox")
+    br
+    label
+      | Четвертый уровень:
+      select#activityFilter
+        option(value="all") Жанр
+        option(value="fantasy") Страна
+        option(value="figthting") Статус
+        option(value="thriller") Рейтинг
+        option(value="comedy") Название
+      | по убыванию?
+      input(type="checkbox")
+    br
+    input(type="button", value="Сортировать")
+  fieldset.data__fieldset
+    legend.data__legend Фильтр: 
+    br
+    | Название:
+    input(type="search")
+    br
+    | Страна:
+    input(type="search")
+    br
+    | Жанр:
+    input(type="search")
+    br
+    | Статус:
+    input(type="search")
+  h2.data__title Таблица сериалов
+  table.data__table(border="1", cellpadding="6", cellspacing="0")
+    thead
+      tr
+        th #
+        th Название
+        th Жанр
+        th Рейтинг
+        th Статус
+    tbody
+      

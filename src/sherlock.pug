@@ -1,0 +1,28 @@
+extends layout.pug
+
+block content
+
+  article.series
+    img.series__poster(src="assets/sherlock.jpg", alt="Шерлок (Sherlock)", width="720", height="480")
+    h2.series__section-title Характеристики
+    ul.series__features
+      li.series__feature
+        strong.series__label Годы выхода:
+        | 2010–2017
+      li.series__feature
+        strong.series__label Сезонов:
+        | 4
+      li.series__feature
+        strong.series__label Жанры:
+        | Детектив, Криминал, Драма
+      li.series__feature
+        strong.series__label Страна:
+        | Великобритания
+      li.series__feature
+        strong.series__label Создатели:
+        | Стивен Моффат, Марк Гэтисс
+    h3.series__section-title Описание
+    p.series__description Современная интерпретация Шерлока Холмса и доктора Ватсона в Лондоне.
+    p.series__back
+      a.series__back-link(href="index.html", title="Назад на главную") ← Вернуться на главную
+

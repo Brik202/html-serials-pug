@@ -1,0 +1,28 @@
+extends layout.pug
+
+block content
+
+  article.series
+    img.series__poster(src="assets/darj.jpg", alt="Тьма (Dark)", width="720", height="480")
+    h2.series__section-title Характеристики
+    ul.series__features
+      li.series__feature
+        strong.series__label Годы выхода:
+        | 2017–2020
+      li.series__feature
+        strong.series__label Сезонов:
+        | 3
+      li.series__feature
+        strong.series__label Жанры:
+        | Научная фантастика, Триллер, Мистика
+      li.series__feature
+        strong.series__label Страна:
+        | Германия
+      li.series__feature
+        strong.series__label Создатели:
+        | Баран бо Одар, Янтйе Фризе
+    h3.series__section-title Описание
+    p.series__description Четыре семьи в немецком городке сталкиваются со временем, тайнами и парадоксами.
+    p.series__back
+      a.series__back-link(href="index.html", title="Назад на главную") ← Вернуться на главную
+

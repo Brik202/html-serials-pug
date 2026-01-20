@@ -1,0 +1,27 @@
+extends layout.pug
+
+block content
+
+  article.series
+    img.series__poster(src="assets/the-crown.jpg", alt="Корона (The Crown)", width="720", height="480")
+    h2.series__section-title Характеристики
+    ul.series__features
+      li.series__feature
+        strong.series__label Годы выхода:
+        | 2016–2023
+      li.series__feature
+        strong.series__label Сезонов:
+        | 6
+      li.series__feature
+        strong.series__label Жанры:
+        | Драма, Биография, История
+      li.series__feature
+        strong.series__label Страна:
+        | Великобритания
+      li.series__feature
+        strong.series__label Создатели:
+        | Питер Морган
+    h3.series__section-title Описание
+    p.series__description Жизнь королевы Елизаветы II и события, сформировавшие современную британскую монархию.
+    p.series__back
+      a.series__back-link(href="index.html", title="Назад на главную") ← Вернуться на главную

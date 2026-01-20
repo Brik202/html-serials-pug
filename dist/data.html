@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serials</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body class="page">
+    <header class="site-header">
+      <nav class="site-header__nav"><a class="site-header__link" href="index.html">Главная</a><a class="site-header__link" href="data.html">Таблица и график</a></nav>
+    </header>
+    <main class="page__main">
+      <div class="content">
+        <fieldset class="data__fieldset">
+          <legend class="data__legend">График</legend>
+          <h3 class="data__subtitle">Значение по оси OX</h3>
+          <ul class="data__list" type="none">
+            <li>
+              <input type="radio" name="X" value="type">Жанр
+            </li>
+            <li>
+              <input type="radio" name="X" value="country">Статус
+            </li>
+            <li>
+              <input type="radio" name="X" value="date">Рейтинг
+            </li>
+          </ul>
+          <h3 class="data__subtitle">Значение по оси OY</h3>
+          <ul class="data__list" type="none">
+            <li>
+              <input type="checkbox" name="height">Страна
+            </li>
+            <li>
+              <input type="checkbox" name="height">Сезонов
+            </li>
+            <li>
+              <input type="checkbox" name="height">Серий
+            </li>
+          </ul>
+          <input type="submit" value="Построить">
+        </fieldset>
+        <fieldset class="data__fieldset">
+          <legend class="data__legend">Сортировка для поиска</legend>
+          <label>Первый уровень:
+            <select id="filter">
+              <option value="all">Жанр</option>
+              <option value="fantasy">Страна</option>
+              <option value="figthting">Статус</option>
+              <option value="thriller">Рейтинг</option>
+              <option value="comedy">Название</option>
+            </select>по убыванию?
+            <input type="checkbox">
+          </label><br>
+          <label>Второй уровень:
+            <select id="Country">
+              <option value="all">Жанр</option>
+              <option value="fantasy">Страна</option>
+              <option value="figthting">Статус</option>
+              <option value="thriller">Рейтинг</option>
+              <option value="comedy">Название</option>
+            </select>по убыванию?
+            <input type="checkbox">
+          </label><br>
+          <label>Третий уровень:
+            <select id="Rate">
+              <option value="all">Жанр</option>
+              <option value="fantasy">Страна</option>
+              <option value="figthting">Статус</option>
+              <option value="thriller">Рейтинг</option>
+              <option value="comedy">Название</option>
+            </select>по убыванию?
+            <input type="checkbox">
+          </label><br>
+          <label>Четвертый уровень:
+            <select id="activityFilter">
+              <option value="all">Жанр</option>
+              <option value="fantasy">Страна</option>
+              <option value="figthting">Статус</option>
+              <option value="thriller">Рейтинг</option>
+              <option value="comedy">Название</option>
+            </select>по убыванию?
+            <input type="checkbox">
+          </label><br>
+          <input type="button" value="Сортировать">
+        </fieldset>
+        <fieldset class="data__fieldset">
+          <legend class="data__legend">Фильтр: </legend><br>Название:
+          <input type="search"><br>Страна:
+          <input type="search"><br>Жанр:
+          <input type="search"><br>Статус:
+          <input type="search">
+        </fieldset>
+        <h2 class="data__title">Таблица сериалов</h2>
+        <table class="data__table" border="1" cellpadding="6" cellspacing="0">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Название</th>
+              <th>Жанр</th>
+              <th>Рейтинг</th>
+              <th>Статус</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="site-footer__text">2025 год · Группа: Б9123-02.03.03тп · Разработчик: Боровой Димитрий</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

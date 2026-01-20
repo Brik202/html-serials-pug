@@ -1,0 +1,95 @@
+extends layout.pug
+
+block content
+
+  .gallery
+    .gallery__item.gallery__item--big
+      a(href="dark.html")
+        img(src="assets/bbt.png", alt="Постер")
+    .gallery__item.gallery__item--a
+      img(src="assets/bcs.png", alt="Постер")
+    .gallery__item.gallery__item--t
+      img(src="assets/breaking-bad.jpg", alt="Постер")
+    .gallery__item.gallery__item--wide
+      img(src="assets/chernobyl.png", alt="Постер")
+
+  .layout
+    .layout__main
+      article.card
+        h2.card__title.card__title--center Тьма
+        .card__content
+          .card__text-columns
+            .card__text-column
+              p
+                | «Тьма» (англ. Dark) — немецкий драматический и научно-фантастический веб-сериал,
+                | созданный Бараном бо Одаром и Янтье Фризе. Он состоит из трёх сезонов, выходивших с 2017
+                | по 2020 год.
+            .card__text-column.card__text-column--with-action
+              p
+                | Действие сериала разворачивается в вымышленном городке Виндене. События, начало которым
+                | положило исчезновение двух детей, раскрывают тайны и скрытые связи четырёх семей
+                | Виндена.
+              button.btn 
+                a(href="dark.html") Подробнее »
+          .card__media.card__media--wide
+            img(src="assets/darj.jpg", alt="Тьма")
+
+      article.card.card--bordered
+        h2.card__title.card__title--center Шерлок
+        .card__content.card__content--media-left
+          .card__media.card__media--square
+            img(src="assets/sherlock.jpg", alt="Декстер")
+          .card__text
+            p
+              | Судмедэксперт в свободное время убивает преступников. Детектив, который заставляет
+              | сопереживать
+              | маньяку. Он живёт в постоянном страхе, что его поймают, и при этом продолжает следовать
+              | своим
+              | моральным принципам, несмотря на то, что они идут вразрез с законом.
+            button.btn 
+              a(href="sherlock.html") Подробнее »
+
+    .layout__aside
+      article.card.card--vertical
+        .card__content
+          .card__text
+            h3.card__title Доктор Хаус
+            p
+              | Сериал рассказывает о команде врачей, которые должны правильно поставить диагноз пациенту и
+              | спасти его.
+            button.btn.btn--small Подробнее »
+          .card__media.card__media--circle
+            img(src="assets/dhouse.png", alt="Доктор Хаус")
+
+      article.card.card--vertical
+        .card__content
+          .card__media.card__media--circle
+            img(src="assets/friends.png", alt="Друзья")
+          .card__text
+            h3.card__title Друзья
+            p
+              | Шестеро друзей – Рейчел, Моника, Фиби, Джоуи, Чендлер и Росс – живут по соседству, вместе убивают
+              | время, делятся секретами и иногда очень сильно влюбляются.
+            button.btn.btn--small Подробнее »
+
+      article.card.card--vertical
+        .card__content
+          .card__text
+            h3.card__title Игра престолов
+            p
+              | Рыцари, мертвецы и драконы — в эпической битве за судьбы мира. Сериал, который навсегда изменил
+              | телевидение
+            button.btn.btn--small Подробнее »
+          .card__media.card__media--circle
+            img(src="assets/game-of-thrones.jpg", alt="Игра престолов")
+
+      article.card.card--vertical
+        .card__content
+          .card__media.card__media--circle
+            img(src="assets/sheldon.png", alt="Детство Шелдона")
+          .card__text
+            h3.card__title Детство Шелдона
+            p
+              | Юный вундеркинд поступает в среднюю школу. Спин-офф «Теории большого взрыва» о ранних годах
+              | Шелдона Купера
+            button.btn.btn--small Подробнее »
